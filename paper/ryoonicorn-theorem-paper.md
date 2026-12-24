@@ -1,4 +1,4 @@
-# How Efficiently Do Korean Racing Betting Markets Reflect Public Information? A Pre-Registered Test of Seven Pool Types
+# Thin Pools Lag Thick Pools: Cross-Pool Mispricing in Korean Trifecta Betting
 
 2026-10-12 · Jungrun Kim
 
@@ -245,6 +245,14 @@ Incidentally, differences between trainers explain 19.5% of the variation in wee
 ### 8.1 Why only the trifecta pool is inefficient
 
 The trio pool carries KRW 0.7–1.1 billion over 154 combinations per race; the trifecta carries around KRW 500 million over 925. The average amount per combination differs by a factor of about nine, and in the trifecta about 20% of a race's combinations have so little money that they hit the odds cap (9999.9). Small bets by individual bettors move combination-level prices substantially. The interpretation that information about the same horses is reflected in prices in the thick pools (trio, exacta) but buried in noise in the thin pool matches the combination weights (trifecta pool 0.1, trio and exacta pools 0.6–0.7). This extends the cross-pool inconsistency framework of Hausch, Ziemba & Rubinstein (1981) to comparisons among exotic pools, and is a stronger claim in that it is reproduced from market information alone, without a fundamental model.
+
+Thick and thin here do not describe how evenly money is spread across combinations; they describe the depth of money on each combination. A thick pool has few combinations and a large total, so every combination carries a substantial amount. A thin pool has many combinations, so the same money is split finely and each combination carries little. Money concentrates on popular combinations inside a thick pool as well, so the two pools differ in depth, not in the shape of the distribution.
+
+![Figure 1. Depth of a thick pool versus a thin pool](../assets/fig_pool_depth_en.svg)
+
+**Figure 1. Depth of a thick pool versus a thin pool.** Each column is one combination and its height is the money on that combination. The number of columns follows the actual ratio of combinations (154 to 925), drawn as 6 and 36; the heights follow the roughly ninefold difference in average amount per combination, drawn as 9 to 1. Column width carries no meaning, and because the amount differs from one combination to the next, this is a schematic of the averages only.
+
+In a pari-mutuel pool the odds of a combination are set by the money on it (the formula in Section 8.2). A new bet of a given size therefore moves the odds more, the less money is already on that combination. In a thick pool a new bet barely changes the price, so what remains is an average of many bettors' judgements; in a thin pool a single small bet changes the price substantially, so the price carries more chance than information. This is why reconstructing thin-pool prices from thick-pool prices is more accurate.
 
 ### 8.2 Why backtest returns cannot be read as real-world returns
 
